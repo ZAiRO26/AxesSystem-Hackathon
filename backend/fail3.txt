@@ -1,0 +1,25 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-7.4.4, pluggy-1.6.0 -- C:\Users\ravis\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Development\AntiGravity\AxesSystem-Masai-1\backend
+plugins: anchorpy-0.18.0, anyio-4.11.0, asyncio-0.23.3, xprocess-0.18.1
+asyncio: mode=Mode.STRICT
+collecting ... collected 4 items
+
+tests/test_main.py::TestFileUpload::test_upload_valid_wkt PASSED         [ 25%]
+tests/test_main.py::TestFileUpload::test_upload_invalid_extension PASSED [ 50%]
+tests/test_main.py::TestFileUpload::test_upload_disguised_malware FAILED [ 75%]
+tests/test_main.py::TestFileUpload::test_upload_empty_file PASSED        [100%]
+
+================================== FAILURES ===================================
+D:\Development\AntiGravity\AxesSystem-Masai-1\backend\main.py:321: UnicodeDecodeError: 'utf-8' codec can't decode byte 0x90 in position 2: invalid start byte
+============================== warnings summary ===============================
+tests/test_main.py::TestFileUpload::test_upload_valid_wkt
+  D:\Development\AntiGravity\AxesSystem-Masai-1\backend\main.py:233: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+    all_lines_union = gdf.unary_union
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_main.py::TestFileUpload::test_upload_disguised_malware - Un...
+=================== 1 failed, 3 passed, 1 warning in 13.98s ===================
+pytest-xprocess reminder::Be sure to terminate the started process by running 'pytest --xkill' if you have not explicitly done so in your fixture with 'xprocess.getinfo(<process_name>).terminate()'.
